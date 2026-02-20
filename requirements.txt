@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+python-dateutil
+urllib3
+PyQt5
+pytest

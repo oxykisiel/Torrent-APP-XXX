@@ -1,0 +1,1 @@
+"""Torrent aggregator – pakiet główny."""
